@@ -1,0 +1,32 @@
+table ModelMetrics
+	lineageTag: 3f471ed5-74e6-5c3f-b325-025adadb4159
+
+	column evaluation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: evaluation
+		lineageTag: ee55fee2-2dad-594e-8478-153e6db6a31b
+
+	column metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: metric
+		lineageTag: 8e230b46-e7a1-54c3-af74-0198f1774802
+
+	column value
+		dataType: double
+		formatString: 0.0000
+		summarizeBy: none
+		sourceColumn: value
+		lineageTag: fd80d1c5-7e57-55b8-8d3f-ff604b66ca78
+
+	partition ModelMetrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\model_metrics.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"evaluation", "metric", "value"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"evaluation", type text}, {"metric", type text}, {"value", type number}}, "en-US")
+				in
+				    Typed

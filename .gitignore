@@ -222,3 +222,6 @@ data/raw/
 outputs/reproduced/*.sqlite
 outputs/reproduced/held_out_scores.csv
 outputs/reproduced/sample_review_features.csv
+
+# Power BI inputs: order-level rows exported by scripts/export_powerbi_data.py
+powerbi/data/

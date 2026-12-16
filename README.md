@@ -48,7 +48,8 @@ The script builds the one-row-per-order table, reproduces the historical model, 
 
 ## Deliverables and limitations
 
-- [Excel workbook](powerbi/Ecommerce_Delivery_CX_POWERBI_READY%281%29.xlsx): tables and native Excel charts; **no editable Power BI .pbix/.pbit is supplied**.
+- [Power BI project](powerbi/README.md) (`powerbi/EcommerceDeliveryCXRisk.pbip`): a TMDL semantic model with 33 DAX measures and three report pages (delivery performance, review risk, early warning and experimentation). It was refreshed and rendered in Power BI Desktop, and its DAX values matched pandas in 352 of 352 checks ([validation](powerbi/VALIDATION.md), [screenshots](powerbi/screenshots/)). Its inputs come from `scripts/export_powerbi_data.py`; no .pbix with embedded rows is published.
+- [Excel workbook](powerbi/Ecommerce_Delivery_CX_POWERBI_READY%281%29.xlsx): tables and native Excel charts. It is not a Power BI file.
 - [Static Python chart exports](outputs/) and the dashboard image above.
 - [Controlled evaluation evidence](outputs/reproduced/verification.json), [timing correction details](docs/CORRECTIONS.md), [SQL](sql/).
 

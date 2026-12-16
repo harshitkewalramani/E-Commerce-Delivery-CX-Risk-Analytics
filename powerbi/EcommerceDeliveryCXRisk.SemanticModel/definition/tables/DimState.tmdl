@@ -1,0 +1,19 @@
+table DimState
+	lineageTag: 44b0e943-e37e-5b56-b4cf-cc26af21a3c7
+
+	column customer_state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_state
+		lineageTag: 7badcd2c-169a-585b-a807-3fed029b21c7
+
+	partition DimState = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\orders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    States = Table.Distinct(Table.SelectColumns(Promoted, {"customer_state"})),
+				    Typed = Table.TransformColumnTypes(States, {{"customer_state", type text}})
+				in
+				    Typed

@@ -1,0 +1,201 @@
+table KPI
+	lineageTag: cc89fabb-8e02-52ec-85dd-510b55e98479
+
+	/// Delivered, reviewed orders with item records.
+	measure 'Eligible Orders' = COUNTROWS ( Orders )
+		formatString: #,0
+		displayFolder: 1 Delivery
+		lineageTag: 27470cb1-bef6-5b24-b7de-2eeb1fd6cb3e
+
+	/// Orders delivered after the estimated delivery date.
+	measure 'SLA Breaches' = CALCULATE ( COUNTROWS ( Orders ), Orders[is_late] = 1 )
+		formatString: #,0
+		displayFolder: 1 Delivery
+		lineageTag: 1e92816a-70b0-52f8-a017-5be8b1e2e448
+
+	measure 'Late Delivery Rate' = DIVIDE ( [SLA Breaches] + 0, [Eligible Orders] )
+		formatString: 0.00%
+		displayFolder: 1 Delivery
+		lineageTag: ad5bf1e5-aba4-52ef-a9ca-13c159e12302
+
+	measure 'On-time Delivery Rate' = DIVIDE ( [Eligible Orders] - [SLA Breaches] + 0, [Eligible Orders] )
+		formatString: 0.00%
+		displayFolder: 1 Delivery
+		lineageTag: dc061d71-6d82-5729-b4b8-5e92ae71e8a2
+
+	/// Mean of delivered minus estimated date, in days; negative means early.
+	measure 'Average Days vs ETA' = AVERAGE ( Orders[delivery_delay_days] )
+		formatString: 0.0
+		displayFolder: 1 Delivery
+		lineageTag: 547f0060-bd94-56bd-8546-03d389d18cae
+
+	/// Hides months with fewer than 100 orders (Sep-Dec 2016 and the last partial month).
+	measure 'Late Rate (months 100+ orders)' = IF ( [Eligible Orders] >= 100, [Late Delivery Rate] )
+		formatString: 0.0%
+		displayFolder: 1 Delivery
+		lineageTag: ea2e9994-318d-533c-8926-916665b4720c
+
+	measure 'Late Rate (states 500+ orders)' = IF ( [Eligible Orders] >= 500, [Late Delivery Rate] )
+		formatString: 0.0%
+		displayFolder: 1 Delivery
+		lineageTag: f474ea93-c7ce-5ee2-8dd9-a35016d8d780
+
+	measure 'SLA Breaches Top 10 States' =
+			VAR r = RANKX ( ALLSELECTED ( DimState[customer_state] ), [SLA Breaches], , DESC, DENSE )
+			RETURN IF ( r <= 10, [SLA Breaches] )
+		formatString: #,0
+		displayFolder: 1 Delivery
+		lineageTag: 3ab4bd4d-35df-5d85-b1c7-642a8964b020
+
+	/// Review score 1 or 2.
+	measure 'Bad Reviews' = SUM ( Orders[is_bad_review] )
+		formatString: #,0
+		displayFolder: 2 Review risk
+		lineageTag: aaa15512-832e-5c6e-ab06-f237968540a2
+
+	measure 'Bad Review Rate' = DIVIDE ( [Bad Reviews], [Eligible Orders] )
+		formatString: 0.0%
+		displayFolder: 2 Review risk
+		lineageTag: bb7d13ad-9838-52fc-800f-114d7a1f7a96
+
+	measure 'Late Bad Review Rate' = CALCULATE ( [Bad Review Rate], Orders[is_late] = 1 )
+		formatString: 0.0%
+		displayFolder: 2 Review risk
+		lineageTag: 7a6f6e34-0e05-5fa1-92f1-4e08dac3e628
+
+	measure 'On-time Bad Review Rate' = CALCULATE ( [Bad Review Rate], Orders[is_late] = 0 )
+		formatString: 0.0%
+		displayFolder: 2 Review risk
+		lineageTag: 83cd9cf5-c6de-5028-b712-cd945d8c86ce
+
+	/// Late bad-review rate divided by on-time bad-review rate (5.86 for the full cohort).
+	measure 'Late vs On-time Rate Ratio' = DIVIDE ( [Late Bad Review Rate], [On-time Bad Review Rate] )
+		formatString: 0.00
+		displayFolder: 2 Review risk
+		lineageTag: c761bbdd-71d8-5d7c-9287-682f587d60b8
+
+	/// Rate ratio minus one (486% for the full cohort); not the same number as the ratio.
+	measure 'Late vs On-time Relative Increase' = [Late vs On-time Rate Ratio] - 1
+		formatString: 0.0%
+		displayFolder: 2 Review risk
+		lineageTag: fc0f9ab3-0c4a-5dc1-ba66-a15113881976
+
+	measure 'Rate Ratio Label' =
+			VAR r = [Late vs On-time Rate Ratio]
+			RETURN IF ( NOT ISBLANK ( r ), FORMAT ( r, "0.00" ) & "x rate ratio" )
+		displayFolder: 2 Review risk
+		lineageTag: 063ce070-f2a0-50d8-aa30-a5538fe844f6
+
+	measure 'Relative Increase Label' =
+			VAR r = [Late vs On-time Relative Increase]
+			RETURN IF ( NOT ISBLANK ( r ), "+" & FORMAT ( r * 100, "0" ) & "% relative increase" )
+		displayFolder: 2 Review risk
+		lineageTag: 1fb67365-5cb0-52d0-a2a2-701ba451f733
+
+	measure 'Average Review Score' = AVERAGE ( Orders[review_score] )
+		formatString: 0.00
+		displayFolder: 2 Review risk
+		lineageTag: 52dcd6cc-5443-576a-8540-85f30cb33720
+
+	/// Bad-review rate for the 15 largest categories with at least 500 orders.
+	measure 'Bad Review Rate (500+ orders)' =
+			VAR r = RANKX ( ALLSELECTED ( Orders[category] ), [Eligible Orders], , DESC, DENSE )
+			RETURN IF ( [Eligible Orders] >= 500 && r <= 15, [Bad Review Rate] )
+		formatString: 0.0%
+		displayFolder: 2 Review risk
+		lineageTag: 389c997a-2fab-5205-81d3-237d849e2029
+
+	/// Chronological held-out cohort scored at the ETA+1 checkpoint (retrospective).
+	measure 'Held-out Orders' = COUNTROWS ( HeldOut )
+		formatString: #,0
+		displayFolder: 3 Early warning
+		lineageTag: e2369876-1f06-54e0-a237-771b059e8af5
+
+	measure 'Held-out Bad Review Rate' = DIVIDE ( SUM ( HeldOut[is_bad_review] ), [Held-out Orders] )
+		formatString: 0.0%
+		displayFolder: 3 Early warning
+		lineageTag: fe5b220b-0f15-5640-85ab-308ff704c412
+
+	measure 'Top Decile Orders' = CALCULATE ( [Held-out Orders], HeldOut[risk_decile] = 10 )
+		formatString: #,0
+		displayFolder: 3 Early warning
+		lineageTag: 9beefc0c-984d-5cc2-a435-2309af7d3337
+
+	measure 'Top Decile Bad Review Rate' = CALCULATE ( [Held-out Bad Review Rate], HeldOut[risk_decile] = 10 )
+		formatString: 0.0%
+		displayFolder: 3 Early warning
+		lineageTag: a135954c-fd38-516e-906b-b11dbfcf4f85
+
+	measure 'Top Decile Lift' = DIVIDE ( [Top Decile Bad Review Rate], CALCULATE ( [Held-out Bad Review Rate], ALL ( HeldOut ) ) )
+		formatString: 0.00
+		displayFolder: 3 Early warning
+		lineageTag: 7f2df215-e27a-57c2-818d-7b2f03621a9f
+
+	/// Availability-safe evaluation on the held-out cohort, from verification.json.
+	measure 'Model ROC-AUC' = CALCULATE ( MAX ( ModelMetrics[value] ), ModelMetrics[metric] = "ROC-AUC", ModelMetrics[evaluation] = "Availability-safe (corrected)" )
+		formatString: 0.0000
+		displayFolder: 3 Early warning
+		lineageTag: 2828106c-5edd-54c2-b517-8375f794d8d5
+
+	measure 'Metric Value' = MAX ( ModelMetrics[value] )
+		formatString: #,0.####
+		displayFolder: 3 Early warning
+		lineageTag: e931839c-27b5-5bb2-9689-570c5c9e8adf
+
+	measure 'Risk Score' = MAX ( HeldOut[risk_score] )
+		formatString: 0.000
+		displayFolder: 3 Early warning
+		lineageTag: e04c0299-45df-5a94-8a19-79b781da1ca6
+
+	measure 'Top 15 Risk Score' =
+			VAR r = RANKX ( ALL ( HeldOut[order_ref] ), [Risk Score], , DESC, DENSE )
+			RETURN IF ( r <= 15, [Risk Score] )
+		formatString: 0.000
+		displayFolder: 3 Early warning
+		lineageTag: b70da2bd-5931-5c62-a650-d8b37b356646
+
+	measure 'Experiment Sample Size' = CALCULATE ( MAX ( ExperimentDesign[value] ), ExperimentDesign[parameter] = "Total sample" )
+		formatString: #,0
+		displayFolder: 4 Experiment
+		lineageTag: e72e3df2-1c09-5ee4-aa42-a49b0b8fc98f
+
+	measure 'Orders per Arm' = CALCULATE ( MAX ( ExperimentDesign[value] ), ExperimentDesign[parameter] = "Orders per arm" )
+		formatString: #,0
+		displayFolder: 4 Experiment
+		lineageTag: c393a580-9cd2-5dff-aa05-d875c8171fc7
+
+	measure 'Planning Power' = CALCULATE ( MAX ( ExperimentDesign[value] ), ExperimentDesign[parameter] = "Planning power" )
+		formatString: 0%
+		displayFolder: 4 Experiment
+		lineageTag: 4bae05a5-079c-5593-b3c1-65fb4c116f29
+
+	measure 'Simulation Runs' = COUNTROWS ( Simulation )
+		formatString: #,0
+		displayFolder: 4 Experiment
+		lineageTag: 782eea50-001a-5b0f-a62f-1b8d0dbe3346
+
+	/// Share of the 10,000 seeded simulated experiments with p < 0.05; recomputed from the runs.
+	measure 'Simulated Power' = AVERAGE ( Simulation[significant] )
+		formatString: 0.00%
+		displayFolder: 4 Experiment
+		lineageTag: 0aa2af00-1d94-58a0-bb5e-56ef7cbc42a9
+
+	measure 'Mean Simulated Difference' = AVERAGE ( Simulation[difference] )
+		formatString: +0.0%;-0.0%
+		displayFolder: 4 Experiment
+		lineageTag: 65d92116-eda4-574c-afaa-8f3189e55f36
+
+	column Placeholder
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Placeholder
+		lineageTag: 16fffb62-211b-5b5c-8d97-eea7a5124c2e
+
+	partition KPI = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Placeholder = text], {})
+				in
+				    Source

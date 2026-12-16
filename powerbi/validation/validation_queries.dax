@@ -1,0 +1,48 @@
+// Each block starts with "// QUERY <name>"; compare with scripts/validate_powerbi.py output.
+// QUERY headline
+EVALUATE
+ROW (
+    "Eligible Orders", [Eligible Orders],
+    "SLA Breaches", [SLA Breaches],
+    "Late Delivery Rate", [Late Delivery Rate],
+    "On-time Delivery Rate", [On-time Delivery Rate],
+    "Average Days vs ETA", [Average Days vs ETA],
+    "Bad Review Rate", [Bad Review Rate],
+    "Late Bad Review Rate", [Late Bad Review Rate],
+    "On-time Bad Review Rate", [On-time Bad Review Rate],
+    "Late vs On-time Rate Ratio", [Late vs On-time Rate Ratio],
+    "Late vs On-time Relative Increase", [Late vs On-time Relative Increase],
+    "Rate Ratio Label", [Rate Ratio Label],
+    "Relative Increase Label", [Relative Increase Label],
+    "Average Review Score", [Average Review Score],
+    "Held-out Orders", [Held-out Orders],
+    "Held-out Bad Review Rate", [Held-out Bad Review Rate],
+    "Top Decile Orders", [Top Decile Orders],
+    "Top Decile Bad Review Rate", [Top Decile Bad Review Rate],
+    "Top Decile Lift", [Top Decile Lift],
+    "Model ROC-AUC", [Model ROC-AUC],
+    "Experiment Sample Size", [Experiment Sample Size],
+    "Orders per Arm", [Orders per Arm],
+    "Planning Power", [Planning Power],
+    "Simulation Runs", [Simulation Runs],
+    "Simulated Power", [Simulated Power]
+)
+// QUERY by_customer_state
+EVALUATE SUMMARIZECOLUMNS ( DimState[customer_state], "orders", [Eligible Orders], "late_rate", [Late Delivery Rate], "bad_rate", [Bad Review Rate] )
+// QUERY by_category
+EVALUATE SUMMARIZECOLUMNS ( Orders[category], "orders", [Eligible Orders], "bad_rate", [Bad Review Rate] )
+// QUERY by_review_score
+EVALUATE SUMMARIZECOLUMNS ( Orders[review_score], "orders", [Eligible Orders] )
+// QUERY by_delay_bucket
+EVALUATE SUMMARIZECOLUMNS ( Orders[delay_bucket], "orders", [Eligible Orders], "bad_rate", [Bad Review Rate] )
+// QUERY by_month
+EVALUATE SUMMARIZECOLUMNS ( DimMonth[purchase_month], "orders", [Eligible Orders], "late_rate", [Late Delivery Rate] )
+// QUERY by_risk_decile
+EVALUATE SUMMARIZECOLUMNS ( HeldOut[risk_decile], "orders", [Held-out Orders], "bad_rate", [Held-out Bad Review Rate] )
+// QUERY by_risk_band
+EVALUATE SUMMARIZECOLUMNS ( HeldOut[risk_band], "orders", [Held-out Orders], "bad_rate", [Held-out Bad Review Rate] )
+// QUERY filter_state_sp
+// Slicer behaviour: a customer-state selection must filter the order measures through DimState.
+EVALUATE CALCULATETABLE ( ROW ( "orders", [Eligible Orders], "late_rate", [Late Delivery Rate], "rate_ratio", [Late vs On-time Rate Ratio] ), DimState[customer_state] = "SP" )
+// QUERY filter_year_2018
+EVALUATE CALCULATETABLE ( ROW ( "orders", [Eligible Orders], "late_rate", [Late Delivery Rate], "late_bad_rate", [Late Bad Review Rate] ), DimMonth[year] = 2018 )

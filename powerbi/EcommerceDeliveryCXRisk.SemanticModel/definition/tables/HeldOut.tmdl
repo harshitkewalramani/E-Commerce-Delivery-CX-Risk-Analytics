@@ -1,0 +1,67 @@
+table HeldOut
+	lineageTag: 9d750c8f-0d0d-55c1-9c79-b7a65d997010
+
+	column order_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_id
+		lineageTag: d61c90fb-52aa-5533-9024-16bc2504b04b
+
+	column order_ref
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_ref
+		lineageTag: dfeb8440-19c6-558e-b029-8545b96db54e
+
+	column risk_score
+		dataType: double
+		formatString: 0.000
+		summarizeBy: none
+		sourceColumn: risk_score
+		lineageTag: 689419bc-7687-5187-9902-b67a11de79f3
+
+	column risk_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: risk_band
+		lineageTag: ac05fbb1-ee01-57b5-a8c6-7d2058be66b3
+
+	column is_bad_review
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_bad_review
+		lineageTag: 3f891406-ebab-5653-a96f-e833050346ab
+
+	column risk_decile
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: risk_decile
+		lineageTag: 644676e8-f4b8-5e5a-8b1d-e6af9f708182
+
+	column observed_outcome
+		dataType: string
+		summarizeBy: none
+		sourceColumn: observed_outcome
+		lineageTag: 30f6a0b4-f2bd-5567-a66a-9dc68006981f
+
+	column decile
+		dataType: string
+		summarizeBy: none
+		sourceColumn: decile
+		sortByColumn: risk_decile
+		lineageTag: 3f353ccf-b8fd-5d06-a911-64ed65ca3a6f
+
+	partition HeldOut = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\held_out_scores.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"order_id", "order_ref", "risk_score", "risk_band", "is_bad_review", "risk_decile"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"order_id", type text}, {"order_ref", type text}, {"risk_score", type number}, {"risk_band", type text}, {"is_bad_review", Int64.Type}, {"risk_decile", Int64.Type}}, "en-US"),
+				    Outcome = Table.AddColumn(Typed, "observed_outcome", each if [is_bad_review] = 1 then "Bad review" else "Not bad", type text),
+				    Decile = Table.AddColumn(Outcome, "decile", each "D" & Text.From([risk_decile]), type text)
+				in
+				    Decile

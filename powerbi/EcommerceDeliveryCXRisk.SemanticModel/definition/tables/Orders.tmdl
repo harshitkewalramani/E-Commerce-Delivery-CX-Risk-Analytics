@@ -1,0 +1,112 @@
+table Orders
+	lineageTag: 7b239d8b-b9a4-5322-8332-594ac8e6304b
+
+	column order_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_id
+		lineageTag: a27ab3c6-22dd-5bf1-ac9d-10a269db2159
+
+	column customer_state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_state
+		lineageTag: d9710cf1-5a53-56b1-90d0-28356a5624f9
+
+	column seller_state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: seller_state
+		lineageTag: 565ef94a-2690-5a2e-ba56-229dc212d38b
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+		lineageTag: e442cf61-7398-53c7-8068-cd7db510df15
+
+	column delivery_delay_days
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: delivery_delay_days
+		lineageTag: d48ed6b4-932f-5ef9-8b72-3e4731bf6780
+
+	column is_late
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_late
+		lineageTag: 37070497-ac42-5d22-9bc8-792fd874498e
+
+	column is_bad_review
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: is_bad_review
+		lineageTag: 4583b3a6-6d53-5965-877c-85241c28bf48
+
+	column review_score
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: review_score
+		lineageTag: f5e0616e-1d98-55a3-b572-9be39428d1cd
+
+	column distance_km
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: distance_km
+		lineageTag: 573c115c-8fec-5d55-b47b-614124fc4bd3
+
+	column order_value
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: order_value
+		lineageTag: bf9b4582-553d-54f9-b9fa-fc1a6bdc235d
+
+	column purchase_month
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: purchase_month
+		lineageTag: e60f196c-95f6-5b80-86c9-d31bec0853ca
+
+	column delay_bucket
+		dataType: string
+		summarizeBy: none
+		sourceColumn: delay_bucket
+		sortByColumn: delay_bucket_order
+		lineageTag: b56cee87-4d6f-59a4-a362-c99190de3336
+
+	column delay_bucket_order
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: delay_bucket_order
+		lineageTag: c9b663b0-f341-5c7c-8f4c-dfedd9afeaed
+
+	column delivery_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: delivery_status
+		lineageTag: 70cbc4c3-478b-52d6-bad3-0ec1925d0eb5
+
+	column review_outcome
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_outcome
+		lineageTag: 1a859b52-926d-5d4c-b83d-b8a946489269
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\orders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"order_id", "customer_state", "seller_state", "category", "delivery_delay_days", "is_late", "is_bad_review", "review_score", "distance_km", "order_value", "purchase_month", "delay_bucket", "delay_bucket_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"order_id", type text}, {"customer_state", type text}, {"seller_state", type text}, {"category", type text}, {"delivery_delay_days", type number}, {"is_late", Int64.Type}, {"is_bad_review", Int64.Type}, {"review_score", Int64.Type}, {"distance_km", type number}, {"order_value", type number}, {"purchase_month", type date}, {"delay_bucket", type text}, {"delay_bucket_order", Int64.Type}}, "en-US"),
+				    Status = Table.AddColumn(Typed, "delivery_status", each if [is_late] = 1 then "Late" else "On time", type text),
+				    Outcome = Table.AddColumn(Status, "review_outcome", each if [is_bad_review] = 1 then "Bad review (1-2)" else "Not bad (3-5)", type text)
+				in
+				    Outcome

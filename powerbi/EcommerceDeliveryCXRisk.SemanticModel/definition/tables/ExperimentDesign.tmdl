@@ -1,0 +1,26 @@
+table ExperimentDesign
+	lineageTag: 790b838b-afe5-52bb-b4f1-25222b9c6685
+
+	column parameter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: parameter
+		lineageTag: f898eec4-84d3-5922-93d9-3daa360a970a
+
+	column value
+		dataType: double
+		formatString: #,0.####
+		summarizeBy: none
+		sourceColumn: value
+		lineageTag: 5575517e-d5db-513f-98a2-09c608179f0b
+
+	partition ExperimentDesign = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\experiment_design.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"parameter", "value"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"parameter", type text}, {"value", type number}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,674 @@
+{
+  "headline": {
+    "Eligible Orders": 95832,
+    "SLA Breaches": 7661,
+    "Late Delivery Rate": 0.07994198180148593,
+    "On-time Delivery Rate": 0.9200580181985141,
+    "Average Days vs ETA": -11.21521305975983,
+    "Bad Review Rate": 0.12806786877034812,
+    "Late Bad Review Rate": 0.5405299569246834,
+    "On-time Bad Review Rate": 0.09222987149969945,
+    "Late vs On-time Rate Ratio": 5.860682099361321,
+    "Late vs On-time Relative Increase": 4.860682099361321,
+    "Rate Ratio Label": "5.86x rate ratio",
+    "Relative Increase Label": "+486% relative increase",
+    "Average Review Score": 4.155824776692545,
+    "Held-out Orders": 1277,
+    "Held-out Bad Review Rate": 0.49569303054032887,
+    "Top Decile Orders": 128,
+    "Top Decile Bad Review Rate": 0.75,
+    "Top Decile Lift": 1.5130331753554502,
+    "Model ROC-AUC": 0.631168251351643,
+    "Experiment Sample Size": 524,
+    "Orders per Arm": 262,
+    "Planning Power": 0.8,
+    "Simulation Runs": 10000,
+    "Simulated Power": 0.7774
+  },
+  "by_customer_state": {
+    "AC": {
+      "orders": 80.0,
+      "late_rate": 0.0375,
+      "bad_rate": 0.15
+    },
+    "AL": {
+      "orders": 394.0,
+      "late_rate": 0.233502538071066,
+      "bad_rate": 0.2131979695431472
+    },
+    "AM": {
+      "orders": 144.0,
+      "late_rate": 0.041666666666666664,
+      "bad_rate": 0.13194444444444445
+    },
+    "AP": {
+      "orders": 66.0,
+      "late_rate": 0.045454545454545456,
+      "bad_rate": 0.06060606060606061
+    },
+    "BA": {
+      "orders": 3229.0,
+      "late_rate": 0.13719417776401363,
+      "bad_rate": 0.17002167853824712
+    },
+    "CE": {
+      "orders": 1273.0,
+      "late_rate": 0.15239591516103693,
+      "bad_rate": 0.17124901806755696
+    },
+    "DF": {
+      "orders": 2070.0,
+      "late_rate": 0.07101449275362319,
+      "bad_rate": 0.1323671497584541
+    },
+    "ES": {
+      "orders": 1969.0,
+      "late_rate": 0.11884205180294566,
+      "bad_rate": 0.13814118842051804
+    },
+    "GO": {
+      "orders": 1946.0,
+      "late_rate": 0.07965056526207605,
+      "bad_rate": 0.13206577595066804
+    },
+    "MA": {
+      "orders": 712.0,
+      "late_rate": 0.19241573033707865,
+      "bad_rate": 0.199438202247191
+    },
+    "MG": {
+      "orders": 11285.0,
+      "late_rate": 0.05511741249446168,
+      "bad_rate": 0.11750110766504208
+    },
+    "MS": {
+      "orders": 699.0,
+      "late_rate": 0.11587982832618025,
+      "bad_rate": 0.13304721030042918
+    },
+    "MT": {
+      "orders": 879.0,
+      "late_rate": 0.06598407281001138,
+      "bad_rate": 0.12741751990898748
+    },
+    "PA": {
+      "orders": 933.0,
+      "late_rate": 0.1189710610932476,
+      "bad_rate": 0.1789924973204716
+    },
+    "PB": {
+      "orders": 512.0,
+      "late_rate": 0.107421875,
+      "bad_rate": 0.1484375
+    },
+    "PE": {
+      "orders": 1579.0,
+      "late_rate": 0.10639645345155162,
+      "bad_rate": 0.1481950601646612
+    },
+    "PI": {
+      "orders": 471.0,
+      "late_rate": 0.1592356687898089,
+      "bad_rate": 0.1613588110403397
+    },
+    "PR": {
+      "orders": 4900.0,
+      "late_rate": 0.049183673469387755,
+      "bad_rate": 0.10877551020408163
+    },
+    "RJ": {
+      "orders": 12211.0,
+      "late_rate": 0.13291294734255998,
+      "bad_rate": 0.1831954794857096
+    },
+    "RN": {
+      "orders": 471.0,
+      "late_rate": 0.10615711252653928,
+      "bad_rate": 0.12951167728237792
+    },
+    "RO": {
+      "orders": 242.0,
+      "late_rate": 0.028925619834710745,
+      "bad_rate": 0.11983471074380166
+    },
+    "RR": {
+      "orders": 41.0,
+      "late_rate": 0.12195121951219512,
+      "bad_rate": 0.14634146341463414
+    },
+    "RS": {
+      "orders": 5327.0,
+      "late_rate": 0.07095926412614981,
+      "bad_rate": 0.11920405481509293
+    },
+    "SC": {
+      "orders": 3519.0,
+      "late_rate": 0.09633418584825235,
+      "bad_rate": 0.12986643932935493
+    },
+    "SE": {
+      "orders": 334.0,
+      "late_rate": 0.1497005988023952,
+      "bad_rate": 0.18862275449101795
+    },
+    "SP": {
+      "orders": 40273.0,
+      "late_rate": 0.05832691877933106,
+      "bad_rate": 0.10687060809971942
+    },
+    "TO": {
+      "orders": 273.0,
+      "late_rate": 0.1282051282051282,
+      "bad_rate": 0.12087912087912088
+    }
+  },
+  "by_category": {
+    "agro_industry_and_commerce": {
+      "orders": 177.0,
+      "bad_rate": 0.12429378531073447
+    },
+    "air_conditioning": {
+      "orders": 241.0,
+      "bad_rate": 0.14107883817427386
+    },
+    "art": {
+      "orders": 191.0,
+      "bad_rate": 0.13612565445026178
+    },
+    "arts_and_craftmanship": {
+      "orders": 22.0,
+      "bad_rate": 0.13636363636363635
+    },
+    "audio": {
+      "orders": 341.0,
+      "bad_rate": 0.21407624633431085
+    },
+    "auto": {
+      "orders": 3775.0,
+      "bad_rate": 0.12847682119205298
+    },
+    "baby": {
+      "orders": 2738.0,
+      "bad_rate": 0.1376917457998539
+    },
+    "bed_bath_table": {
+      "orders": 9105.0,
+      "bad_rate": 0.1582646897309171
+    },
+    "books_general_interest": {
+      "orders": 489.0,
+      "bad_rate": 0.06134969325153374
+    },
+    "books_imported": {
+      "orders": 50.0,
+      "bad_rate": 0.1
+    },
+    "books_technical": {
+      "orders": 252.0,
+      "bad_rate": 0.09126984126984126
+    },
+    "cds_dvds_musicals": {
+      "orders": 12.0,
+      "bad_rate": 0.0
+    },
+    "christmas_supplies": {
+      "orders": 123.0,
+      "bad_rate": 0.11382113821138211
+    },
+    "cine_photo": {
+      "orders": 62.0,
+      "bad_rate": 0.0967741935483871
+    },
+    "computers": {
+      "orders": 174.0,
+      "bad_rate": 0.11494252873563218
+    },
+    "computers_accessories": {
+      "orders": 6481.0,
+      "bad_rate": 0.1451936429563339
+    },
+    "consoles_games": {
+      "orders": 1004.0,
+      "bad_rate": 0.11055776892430279
+    },
+    "construction_tools_construction": {
+      "orders": 721.0,
+      "bad_rate": 0.1276005547850208
+    },
+    "construction_tools_lights": {
+      "orders": 227.0,
+      "bad_rate": 0.0881057268722467
+    },
+    "construction_tools_safety": {
+      "orders": 153.0,
+      "bad_rate": 0.1568627450980392
+    },
+    "cool_stuff": {
+      "orders": 3499.0,
+      "bad_rate": 0.10917404972849386
+    },
+    "costruction_tools_garden": {
+      "orders": 187.0,
+      "bad_rate": 0.11229946524064172
+    },
+    "costruction_tools_tools": {
+      "orders": 94.0,
+      "bad_rate": 0.0851063829787234
+    },
+    "diapers_and_hygiene": {
+      "orders": 25.0,
+      "bad_rate": 0.12
+    },
+    "drinks": {
+      "orders": 281.0,
+      "bad_rate": 0.09608540925266904
+    },
+    "dvds_blu_ray": {
+      "orders": 55.0,
+      "bad_rate": 0.14545454545454545
+    },
+    "electronics": {
+      "orders": 2483.0,
+      "bad_rate": 0.1300845751107531
+    },
+    "fashio_female_clothing": {
+      "orders": 36.0,
+      "bad_rate": 0.16666666666666666
+    },
+    "fashion_bags_accessories": {
+      "orders": 1804.0,
+      "bad_rate": 0.1008869179600887
+    },
+    "fashion_childrens_clothes": {
+      "orders": 5.0,
+      "bad_rate": 0.0
+    },
+    "fashion_male_clothing": {
+      "orders": 105.0,
+      "bad_rate": 0.22857142857142856
+    },
+    "fashion_shoes": {
+      "orders": 229.0,
+      "bad_rate": 0.1091703056768559
+    },
+    "fashion_sport": {
+      "orders": 24.0,
+      "bad_rate": 0.041666666666666664
+    },
+    "fashion_underwear_beach": {
+      "orders": 116.0,
+      "bad_rate": 0.16379310344827586
+    },
+    "fixed_telephony": {
+      "orders": 209.0,
+      "bad_rate": 0.1674641148325359
+    },
+    "flowers": {
+      "orders": 27.0,
+      "bad_rate": 0.037037037037037035
+    },
+    "food": {
+      "orders": 431.0,
+      "bad_rate": 0.09976798143851508
+    },
+    "food_drink": {
+      "orders": 218.0,
+      "bad_rate": 0.04128440366972477
+    },
+    "furniture_bedroom": {
+      "orders": 90.0,
+      "bad_rate": 0.12222222222222222
+    },
+    "furniture_decor": {
+      "orders": 6152.0,
+      "bad_rate": 0.14905721716514955
+    },
+    "furniture_living_room": {
+      "orders": 402.0,
+      "bad_rate": 0.13432835820895522
+    },
+    "furniture_mattress_and_upholstery": {
+      "orders": 37.0,
+      "bad_rate": 0.1891891891891892
+    },
+    "garden_tools": {
+      "orders": 3388.0,
+      "bad_rate": 0.1180637544273908
+    },
+    "health_beauty": {
+      "orders": 8569.0,
+      "bad_rate": 0.11343213910608006
+    },
+    "home_appliances": {
+      "orders": 744.0,
+      "bad_rate": 0.11021505376344086
+    },
+    "home_appliances_2": {
+      "orders": 226.0,
+      "bad_rate": 0.12389380530973451
+    },
+    "home_comfort_2": {
+      "orders": 21.0,
+      "bad_rate": 0.19047619047619047
+    },
+    "home_confort": {
+      "orders": 350.0,
+      "bad_rate": 0.1742857142857143
+    },
+    "home_construction": {
+      "orders": 467.0,
+      "bad_rate": 0.15845824411134904
+    },
+    "housewares": {
+      "orders": 5647.0,
+      "bad_rate": 0.11563662121480432
+    },
+    "industry_commerce_and_business": {
+      "orders": 227.0,
+      "bad_rate": 0.09691629955947137
+    },
+    "kitchen_dining_laundry_garden_furniture": {
+      "orders": 236.0,
+      "bad_rate": 0.1059322033898305
+    },
+    "la_cuisine": {
+      "orders": 12.0,
+      "bad_rate": 0.16666666666666666
+    },
+    "luggage_accessories": {
+      "orders": 1010.0,
+      "bad_rate": 0.08118811881188119
+    },
+    "market_place": {
+      "orders": 265.0,
+      "bad_rate": 0.10566037735849057
+    },
+    "music": {
+      "orders": 37.0,
+      "bad_rate": 0.08108108108108109
+    },
+    "musical_instruments": {
+      "orders": 602.0,
+      "bad_rate": 0.11461794019933555
+    },
+    "office_furniture": {
+      "orders": 1241.0,
+      "bad_rate": 0.21837228041901693
+    },
+    "party_supplies": {
+      "orders": 37.0,
+      "bad_rate": 0.16216216216216217
+    },
+    "pc_gamer": {
+      "orders": 7.0,
+      "bad_rate": 0.2857142857142857
+    },
+    "perfumery": {
+      "orders": 3060.0,
+      "bad_rate": 0.11666666666666667
+    },
+    "pet_shop": {
+      "orders": 1672.0,
+      "bad_rate": 0.10466507177033493
+    },
+    "portateis_cozinha_e_preparadores_de_alimentos": {
+      "orders": 13.0,
+      "bad_rate": 0.23076923076923078
+    },
+    "security_and_services": {
+      "orders": 2.0,
+      "bad_rate": 0.5
+    },
+    "signaling_and_security": {
+      "orders": 136.0,
+      "bad_rate": 0.11029411764705882
+    },
+    "small_appliances": {
+      "orders": 602.0,
+      "bad_rate": 0.11461794019933555
+    },
+    "small_appliances_home_oven_and_coffee": {
+      "orders": 72.0,
+      "bad_rate": 0.06944444444444445
+    },
+    "sports_leisure": {
+      "orders": 7450.0,
+      "bad_rate": 0.11208053691275167
+    },
+    "stationery": {
+      "orders": 2229.0,
+      "bad_rate": 0.09690444145356662
+    },
+    "tablets_printing_image": {
+      "orders": 76.0,
+      "bad_rate": 0.13157894736842105
+    },
+    "telephony": {
+      "orders": 4050.0,
+      "bad_rate": 0.13925925925925925
+    },
+    "toys": {
+      "orders": 3754.0,
+      "bad_rate": 0.11241342567927544
+    },
+    "unknown": {
+      "orders": 1348.0,
+      "bad_rate": 0.16691394658753708
+    },
+    "watches_gifts": {
+      "orders": 5435.0,
+      "bad_rate": 0.1359705611775529
+    }
+  },
+  "by_review_score": {
+    "1": {
+      "orders": 9354.0
+    },
+    "2": {
+      "orders": 2919.0
+    },
+    "3": {
+      "orders": 7916.0
+    },
+    "4": {
+      "orders": 18894.0
+    },
+    "5": {
+      "orders": 56749.0
+    }
+  },
+  "by_month": {
+    "2016-09-01": {
+      "orders": 1.0,
+      "late_rate": 1.0
+    },
+    "2016-10-01": {
+      "orders": 262.0,
+      "late_rate": 0.007633587786259542
+    },
+    "2016-12-01": {
+      "orders": 1.0,
+      "late_rate": 0.0
+    },
+    "2017-01-01": {
+      "orders": 741.0,
+      "late_rate": 0.029689608636977057
+    },
+    "2017-02-01": {
+      "orders": 1643.0,
+      "late_rate": 0.02799756542909312
+    },
+    "2017-03-01": {
+      "orders": 2527.0,
+      "late_rate": 0.05500593589236249
+    },
+    "2017-04-01": {
+      "orders": 2290.0,
+      "late_rate": 0.07729257641921397
+    },
+    "2017-05-01": {
+      "orders": 3518.0,
+      "late_rate": 0.03439454235361
+    },
+    "2017-06-01": {
+      "orders": 3111.0,
+      "late_rate": 0.03792992606878817
+    },
+    "2017-07-01": {
+      "orders": 3842.0,
+      "late_rate": 0.03357626236335242
+    },
+    "2017-08-01": {
+      "orders": 4165.0,
+      "late_rate": 0.033133253301320525
+    },
+    "2017-09-01": {
+      "orders": 4118.0,
+      "late_rate": 0.05123846527440505
+    },
+    "2017-10-01": {
+      "orders": 4446.0,
+      "late_rate": 0.05150697255960414
+    },
+    "2017-11-01": {
+      "orders": 7238.0,
+      "late_rate": 0.14147554573086488
+    },
+    "2017-12-01": {
+      "orders": 5461.0,
+      "late_rate": 0.08258560703167918
+    },
+    "2018-01-01": {
+      "orders": 7013.0,
+      "late_rate": 0.06487950948238985
+    },
+    "2018-02-01": {
+      "orders": 6507.0,
+      "late_rate": 0.15890579376056554
+    },
+    "2018-03-01": {
+      "orders": 6948.0,
+      "late_rate": 0.21056419113413932
+    },
+    "2018-04-01": {
+      "orders": 6752.0,
+      "late_rate": 0.0519845971563981
+    },
+    "2018-05-01": {
+      "orders": 6722.0,
+      "late_rate": 0.08182088664088069
+    },
+    "2018-06-01": {
+      "orders": 6075.0,
+      "late_rate": 0.013662551440329218
+    },
+    "2018-07-01": {
+      "orders": 6121.0,
+      "late_rate": 0.04345695147851658
+    },
+    "2018-08-01": {
+      "orders": 6330.0,
+      "late_rate": 0.10284360189573459
+    }
+  },
+  "by_risk_decile": {
+    "1": {
+      "orders": 128.0,
+      "bad_rate": 0.375
+    },
+    "2": {
+      "orders": 128.0,
+      "bad_rate": 0.3828125
+    },
+    "3": {
+      "orders": 127.0,
+      "bad_rate": 0.33858267716535434
+    },
+    "4": {
+      "orders": 128.0,
+      "bad_rate": 0.46875
+    },
+    "5": {
+      "orders": 128.0,
+      "bad_rate": 0.3984375
+    },
+    "6": {
+      "orders": 127.0,
+      "bad_rate": 0.47244094488188976
+    },
+    "7": {
+      "orders": 128.0,
+      "bad_rate": 0.65625
+    },
+    "8": {
+      "orders": 127.0,
+      "bad_rate": 0.4881889763779528
+    },
+    "9": {
+      "orders": 128.0,
+      "bad_rate": 0.625
+    },
+    "10": {
+      "orders": 128.0,
+      "bad_rate": 0.75
+    }
+  },
+  "by_risk_band": {
+    "Standard": {
+      "orders": 958.0,
+      "bad_rate": 0.4467640918580375
+    },
+    "Elevated": {
+      "orders": 191.0,
+      "bad_rate": 0.5706806282722513
+    },
+    "High": {
+      "orders": 128.0,
+      "bad_rate": 0.75
+    }
+  },
+  "filter_state_sp": {
+    "orders": 40273,
+    "late_rate": 0.05832691877933106,
+    "rate_ratio": 5.189912600074268
+  },
+  "filter_year_2018": {
+    "orders": 52468,
+    "late_rate": 0.09249447282152931,
+    "late_bad_rate": 0.5376056047805481
+  },
+  "by_delay_bucket": {
+    "0-7 days early": {
+      "orders": 22034.0,
+      "bad_rate": 0.1016156848506853
+    },
+    "1-3 days late": {
+      "orders": 2636.0,
+      "bad_rate": 0.19119878603945373
+    },
+    "15+ days early": {
+      "orders": 29453.0,
+      "bad_rate": 0.09156961939361016
+    },
+    "15+ days late": {
+      "orders": 1504.0,
+      "bad_rate": 0.7878989361702128
+    },
+    "4-7 days late": {
+      "orders": 1773.0,
+      "bad_rate": 0.6125211505922166
+    },
+    "8-14 days early": {
+      "orders": 36676.0,
+      "bad_rate": 0.08711418911549787
+    },
+    "8-14 days late": {
+      "orders": 1748.0,
+      "bad_rate": 0.7814645308924485
+    },
+    "Unknown": {
+      "orders": 8.0,
+      "bad_rate": 0.125
+    }
+  }
+}

@@ -1,0 +1,27 @@
+table DimMonth
+	lineageTag: d8104ef8-0d2e-56c8-9702-5cc5392ae952
+
+	column purchase_month
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: purchase_month
+		lineageTag: ad553011-8771-5b90-aadf-af53994061dd
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+		lineageTag: 68f0490d-05ff-5eb2-899e-2b049d4e67c8
+
+	partition DimMonth = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\orders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Months = Table.Distinct(Table.SelectColumns(Promoted, {"purchase_month"})),
+				    Typed = Table.TransformColumnTypes(Months, {{"purchase_month", type date}}, "en-US"),
+				    Year = Table.AddColumn(Typed, "year", each Date.Year([purchase_month]), Int64.Type)
+				in
+				    Year

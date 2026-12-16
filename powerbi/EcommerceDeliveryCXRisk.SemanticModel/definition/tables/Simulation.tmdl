@@ -1,0 +1,56 @@
+table Simulation
+	lineageTag: 970c7a1f-64a5-555a-b675-188e3c7564fe
+
+	column run
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: run
+		lineageTag: 45b9ee50-cc75-5936-bd30-97e4d924478d
+
+	column control_bad_rate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: control_bad_rate
+		lineageTag: 8a146da7-bd48-547b-814f-8f071415516a
+
+	column treatment_bad_rate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: treatment_bad_rate
+		lineageTag: 25787965-866e-546f-b6e8-45fa74338851
+
+	column difference
+		dataType: double
+		summarizeBy: none
+		sourceColumn: difference
+		lineageTag: 1167651a-ac61-5a66-be27-95079471cc3c
+
+	column p_value
+		dataType: double
+		summarizeBy: none
+		sourceColumn: p_value
+		lineageTag: 61be946f-b04b-5486-9539-aa75d660d5c7
+
+	column significant
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: significant
+		lineageTag: 5495dfd3-9680-5a3c-be0e-153fa67e2dce
+
+	column difference_bin
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		summarizeBy: none
+		sourceColumn: difference_bin
+		lineageTag: 95df299e-40bb-5e56-9672-77d6b7a0e00c
+
+	partition Simulation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectRoot & "powerbi\data\simulation_runs.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"run", "control_bad_rate", "treatment_bad_rate", "difference", "p_value", "significant", "difference_bin"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"run", Int64.Type}, {"control_bad_rate", type number}, {"treatment_bad_rate", type number}, {"difference", type number}, {"p_value", type number}, {"significant", Int64.Type}, {"difference_bin", type number}}, "en-US")
+				in
+				    Typed

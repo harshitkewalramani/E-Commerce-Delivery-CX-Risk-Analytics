@@ -1,0 +1,4 @@
+expression ProjectRoot = "C:\E-Commerce-Delivery-CX-Risk-Analytics\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: dca20008-be15-5f21-a9a7-2bf1337c3658
+
+	annotation PBI_ResultType = Text

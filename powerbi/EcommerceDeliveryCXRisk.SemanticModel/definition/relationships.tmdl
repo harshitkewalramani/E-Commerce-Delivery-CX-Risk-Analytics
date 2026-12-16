@@ -1,0 +1,7 @@
+relationship 09cc81a0-ceb4-5442-942a-e32667a84d62
+	fromColumn: Orders.customer_state
+	toColumn: DimState.customer_state
+
+relationship 1d0d10f9-b6f4-53ff-90a4-ce012f3a0302
+	fromColumn: Orders.purchase_month
+	toColumn: DimMonth.purchase_month

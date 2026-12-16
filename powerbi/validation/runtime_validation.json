@@ -1,0 +1,2473 @@
+{
+  "summary": {
+    "checks": 352,
+    "matches": 352,
+    "mismatches": []
+  },
+  "checks": [
+    {
+      "query": "headline",
+      "item": "Eligible Orders",
+      "expected": 95832,
+      "actual": 95832,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "SLA Breaches",
+      "expected": 7661,
+      "actual": 7661,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Late Delivery Rate",
+      "expected": 0.07994198180148593,
+      "actual": 0.07994198180148593,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "On-time Delivery Rate",
+      "expected": 0.9200580181985141,
+      "actual": 0.9200580181985141,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Average Days vs ETA",
+      "expected": -11.21521305975983,
+      "actual": -11.215213051010192,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Bad Review Rate",
+      "expected": 0.12806786877034812,
+      "actual": 0.12806786877034812,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Late Bad Review Rate",
+      "expected": 0.5405299569246834,
+      "actual": 0.5405299569246834,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "On-time Bad Review Rate",
+      "expected": 0.09222987149969945,
+      "actual": 0.09222987149969945,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Late vs On-time Rate Ratio",
+      "expected": 5.860682099361321,
+      "actual": 5.860682099361321,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Late vs On-time Relative Increase",
+      "expected": 4.860682099361321,
+      "actual": 4.860682099361321,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Rate Ratio Label",
+      "expected": "5.86x rate ratio",
+      "actual": "5.86x rate ratio",
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Relative Increase Label",
+      "expected": "+486% relative increase",
+      "actual": "+486% relative increase",
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Average Review Score",
+      "expected": 4.155824776692545,
+      "actual": 4.155824776692545,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Held-out Orders",
+      "expected": 1277,
+      "actual": 1277,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Held-out Bad Review Rate",
+      "expected": 0.49569303054032887,
+      "actual": 0.49569303054032887,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Top Decile Orders",
+      "expected": 128,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Top Decile Bad Review Rate",
+      "expected": 0.75,
+      "actual": 0.75,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Top Decile Lift",
+      "expected": 1.5130331753554502,
+      "actual": 1.5130331753554502,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Model ROC-AUC",
+      "expected": 0.631168251351643,
+      "actual": 0.631168251351643,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Experiment Sample Size",
+      "expected": 524,
+      "actual": 524,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Orders per Arm",
+      "expected": 262,
+      "actual": 262,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Planning Power",
+      "expected": 0.8,
+      "actual": 0.8,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Simulation Runs",
+      "expected": 10000,
+      "actual": 10000,
+      "status": "match"
+    },
+    {
+      "query": "headline",
+      "item": "Simulated Power",
+      "expected": 0.7774,
+      "actual": 0.7774,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AC.orders",
+      "expected": 80.0,
+      "actual": 80,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AC.late_rate",
+      "expected": 0.0375,
+      "actual": 0.0375,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AC.bad_rate",
+      "expected": 0.15,
+      "actual": 0.15,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AL.orders",
+      "expected": 394.0,
+      "actual": 394,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AL.late_rate",
+      "expected": 0.233502538071066,
+      "actual": 0.233502538071066,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AL.bad_rate",
+      "expected": 0.2131979695431472,
+      "actual": 0.2131979695431472,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AM.orders",
+      "expected": 144.0,
+      "actual": 144,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AM.late_rate",
+      "expected": 0.041666666666666664,
+      "actual": 0.041666666666666664,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AM.bad_rate",
+      "expected": 0.13194444444444445,
+      "actual": 0.13194444444444445,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AP.orders",
+      "expected": 66.0,
+      "actual": 66,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AP.late_rate",
+      "expected": 0.045454545454545456,
+      "actual": 0.045454545454545456,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "AP.bad_rate",
+      "expected": 0.06060606060606061,
+      "actual": 0.06060606060606061,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "BA.orders",
+      "expected": 3229.0,
+      "actual": 3229,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "BA.late_rate",
+      "expected": 0.13719417776401363,
+      "actual": 0.13719417776401363,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "BA.bad_rate",
+      "expected": 0.17002167853824712,
+      "actual": 0.17002167853824712,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "CE.orders",
+      "expected": 1273.0,
+      "actual": 1273,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "CE.late_rate",
+      "expected": 0.15239591516103693,
+      "actual": 0.15239591516103693,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "CE.bad_rate",
+      "expected": 0.17124901806755696,
+      "actual": 0.17124901806755696,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "DF.orders",
+      "expected": 2070.0,
+      "actual": 2070,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "DF.late_rate",
+      "expected": 0.07101449275362319,
+      "actual": 0.07101449275362319,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "DF.bad_rate",
+      "expected": 0.1323671497584541,
+      "actual": 0.1323671497584541,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "ES.orders",
+      "expected": 1969.0,
+      "actual": 1969,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "ES.late_rate",
+      "expected": 0.11884205180294566,
+      "actual": 0.11884205180294566,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "ES.bad_rate",
+      "expected": 0.13814118842051804,
+      "actual": 0.13814118842051804,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "GO.orders",
+      "expected": 1946.0,
+      "actual": 1946,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "GO.late_rate",
+      "expected": 0.07965056526207605,
+      "actual": 0.07965056526207605,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "GO.bad_rate",
+      "expected": 0.13206577595066804,
+      "actual": 0.13206577595066804,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MA.orders",
+      "expected": 712.0,
+      "actual": 712,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MA.late_rate",
+      "expected": 0.19241573033707865,
+      "actual": 0.19241573033707865,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MA.bad_rate",
+      "expected": 0.199438202247191,
+      "actual": 0.199438202247191,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MG.orders",
+      "expected": 11285.0,
+      "actual": 11285,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MG.late_rate",
+      "expected": 0.05511741249446168,
+      "actual": 0.05511741249446168,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MG.bad_rate",
+      "expected": 0.11750110766504208,
+      "actual": 0.11750110766504208,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MS.orders",
+      "expected": 699.0,
+      "actual": 699,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MS.late_rate",
+      "expected": 0.11587982832618025,
+      "actual": 0.11587982832618025,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MS.bad_rate",
+      "expected": 0.13304721030042918,
+      "actual": 0.13304721030042918,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MT.orders",
+      "expected": 879.0,
+      "actual": 879,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MT.late_rate",
+      "expected": 0.06598407281001138,
+      "actual": 0.06598407281001138,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "MT.bad_rate",
+      "expected": 0.12741751990898748,
+      "actual": 0.12741751990898748,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PA.orders",
+      "expected": 933.0,
+      "actual": 933,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PA.late_rate",
+      "expected": 0.1189710610932476,
+      "actual": 0.1189710610932476,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PA.bad_rate",
+      "expected": 0.1789924973204716,
+      "actual": 0.1789924973204716,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PB.orders",
+      "expected": 512.0,
+      "actual": 512,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PB.late_rate",
+      "expected": 0.107421875,
+      "actual": 0.107421875,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PB.bad_rate",
+      "expected": 0.1484375,
+      "actual": 0.1484375,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PE.orders",
+      "expected": 1579.0,
+      "actual": 1579,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PE.late_rate",
+      "expected": 0.10639645345155162,
+      "actual": 0.10639645345155162,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PE.bad_rate",
+      "expected": 0.1481950601646612,
+      "actual": 0.1481950601646612,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PI.orders",
+      "expected": 471.0,
+      "actual": 471,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PI.late_rate",
+      "expected": 0.1592356687898089,
+      "actual": 0.1592356687898089,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PI.bad_rate",
+      "expected": 0.1613588110403397,
+      "actual": 0.1613588110403397,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PR.orders",
+      "expected": 4900.0,
+      "actual": 4900,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PR.late_rate",
+      "expected": 0.049183673469387755,
+      "actual": 0.049183673469387755,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "PR.bad_rate",
+      "expected": 0.10877551020408163,
+      "actual": 0.10877551020408163,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RJ.orders",
+      "expected": 12211.0,
+      "actual": 12211,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RJ.late_rate",
+      "expected": 0.13291294734255998,
+      "actual": 0.13291294734255998,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RJ.bad_rate",
+      "expected": 0.1831954794857096,
+      "actual": 0.1831954794857096,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RN.orders",
+      "expected": 471.0,
+      "actual": 471,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RN.late_rate",
+      "expected": 0.10615711252653928,
+      "actual": 0.10615711252653928,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RN.bad_rate",
+      "expected": 0.12951167728237792,
+      "actual": 0.12951167728237792,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RO.orders",
+      "expected": 242.0,
+      "actual": 242,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RO.late_rate",
+      "expected": 0.028925619834710745,
+      "actual": 0.028925619834710745,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RO.bad_rate",
+      "expected": 0.11983471074380166,
+      "actual": 0.11983471074380166,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RR.orders",
+      "expected": 41.0,
+      "actual": 41,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RR.late_rate",
+      "expected": 0.12195121951219512,
+      "actual": 0.12195121951219512,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RR.bad_rate",
+      "expected": 0.14634146341463414,
+      "actual": 0.14634146341463414,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RS.orders",
+      "expected": 5327.0,
+      "actual": 5327,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RS.late_rate",
+      "expected": 0.07095926412614981,
+      "actual": 0.0709592641261498,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "RS.bad_rate",
+      "expected": 0.11920405481509293,
+      "actual": 0.11920405481509293,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SC.orders",
+      "expected": 3519.0,
+      "actual": 3519,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SC.late_rate",
+      "expected": 0.09633418584825235,
+      "actual": 0.09633418584825235,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SC.bad_rate",
+      "expected": 0.12986643932935493,
+      "actual": 0.12986643932935493,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SE.orders",
+      "expected": 334.0,
+      "actual": 334,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SE.late_rate",
+      "expected": 0.1497005988023952,
+      "actual": 0.1497005988023952,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SE.bad_rate",
+      "expected": 0.18862275449101795,
+      "actual": 0.18862275449101795,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SP.orders",
+      "expected": 40273.0,
+      "actual": 40273,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SP.late_rate",
+      "expected": 0.05832691877933106,
+      "actual": 0.05832691877933106,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "SP.bad_rate",
+      "expected": 0.10687060809971942,
+      "actual": 0.10687060809971942,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "TO.orders",
+      "expected": 273.0,
+      "actual": 273,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "TO.late_rate",
+      "expected": 0.1282051282051282,
+      "actual": 0.1282051282051282,
+      "status": "match"
+    },
+    {
+      "query": "by_customer_state",
+      "item": "TO.bad_rate",
+      "expected": 0.12087912087912088,
+      "actual": 0.12087912087912088,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "agro_industry_and_commerce.orders",
+      "expected": 177.0,
+      "actual": 177,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "agro_industry_and_commerce.bad_rate",
+      "expected": 0.12429378531073447,
+      "actual": 0.12429378531073447,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "air_conditioning.orders",
+      "expected": 241.0,
+      "actual": 241,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "air_conditioning.bad_rate",
+      "expected": 0.14107883817427386,
+      "actual": 0.14107883817427386,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "art.orders",
+      "expected": 191.0,
+      "actual": 191,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "art.bad_rate",
+      "expected": 0.13612565445026178,
+      "actual": 0.13612565445026178,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "arts_and_craftmanship.orders",
+      "expected": 22.0,
+      "actual": 22,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "arts_and_craftmanship.bad_rate",
+      "expected": 0.13636363636363635,
+      "actual": 0.13636363636363635,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "audio.orders",
+      "expected": 341.0,
+      "actual": 341,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "audio.bad_rate",
+      "expected": 0.21407624633431085,
+      "actual": 0.21407624633431085,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "auto.orders",
+      "expected": 3775.0,
+      "actual": 3775,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "auto.bad_rate",
+      "expected": 0.12847682119205298,
+      "actual": 0.12847682119205298,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "baby.orders",
+      "expected": 2738.0,
+      "actual": 2738,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "baby.bad_rate",
+      "expected": 0.1376917457998539,
+      "actual": 0.1376917457998539,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "bed_bath_table.orders",
+      "expected": 9105.0,
+      "actual": 9105,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "bed_bath_table.bad_rate",
+      "expected": 0.1582646897309171,
+      "actual": 0.1582646897309171,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_general_interest.orders",
+      "expected": 489.0,
+      "actual": 489,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_general_interest.bad_rate",
+      "expected": 0.06134969325153374,
+      "actual": 0.06134969325153374,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_imported.orders",
+      "expected": 50.0,
+      "actual": 50,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_imported.bad_rate",
+      "expected": 0.1,
+      "actual": 0.1,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_technical.orders",
+      "expected": 252.0,
+      "actual": 252,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "books_technical.bad_rate",
+      "expected": 0.09126984126984126,
+      "actual": 0.09126984126984126,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cds_dvds_musicals.orders",
+      "expected": 12.0,
+      "actual": 12,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cds_dvds_musicals.bad_rate",
+      "expected": 0.0,
+      "actual": 0,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "christmas_supplies.orders",
+      "expected": 123.0,
+      "actual": 123,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "christmas_supplies.bad_rate",
+      "expected": 0.11382113821138211,
+      "actual": 0.11382113821138211,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cine_photo.orders",
+      "expected": 62.0,
+      "actual": 62,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cine_photo.bad_rate",
+      "expected": 0.0967741935483871,
+      "actual": 0.0967741935483871,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "computers.orders",
+      "expected": 174.0,
+      "actual": 174,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "computers.bad_rate",
+      "expected": 0.11494252873563218,
+      "actual": 0.11494252873563218,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "computers_accessories.orders",
+      "expected": 6481.0,
+      "actual": 6481,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "computers_accessories.bad_rate",
+      "expected": 0.1451936429563339,
+      "actual": 0.1451936429563339,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "consoles_games.orders",
+      "expected": 1004.0,
+      "actual": 1004,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "consoles_games.bad_rate",
+      "expected": 0.11055776892430279,
+      "actual": 0.11055776892430279,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_construction.orders",
+      "expected": 721.0,
+      "actual": 721,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_construction.bad_rate",
+      "expected": 0.1276005547850208,
+      "actual": 0.1276005547850208,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_lights.orders",
+      "expected": 227.0,
+      "actual": 227,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_lights.bad_rate",
+      "expected": 0.0881057268722467,
+      "actual": 0.0881057268722467,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_safety.orders",
+      "expected": 153.0,
+      "actual": 153,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "construction_tools_safety.bad_rate",
+      "expected": 0.1568627450980392,
+      "actual": 0.1568627450980392,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cool_stuff.orders",
+      "expected": 3499.0,
+      "actual": 3499,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "cool_stuff.bad_rate",
+      "expected": 0.10917404972849386,
+      "actual": 0.10917404972849386,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "costruction_tools_garden.orders",
+      "expected": 187.0,
+      "actual": 187,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "costruction_tools_garden.bad_rate",
+      "expected": 0.11229946524064172,
+      "actual": 0.11229946524064172,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "costruction_tools_tools.orders",
+      "expected": 94.0,
+      "actual": 94,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "costruction_tools_tools.bad_rate",
+      "expected": 0.0851063829787234,
+      "actual": 0.0851063829787234,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "diapers_and_hygiene.orders",
+      "expected": 25.0,
+      "actual": 25,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "diapers_and_hygiene.bad_rate",
+      "expected": 0.12,
+      "actual": 0.12,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "drinks.orders",
+      "expected": 281.0,
+      "actual": 281,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "drinks.bad_rate",
+      "expected": 0.09608540925266904,
+      "actual": 0.09608540925266904,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "dvds_blu_ray.orders",
+      "expected": 55.0,
+      "actual": 55,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "dvds_blu_ray.bad_rate",
+      "expected": 0.14545454545454545,
+      "actual": 0.14545454545454545,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "electronics.orders",
+      "expected": 2483.0,
+      "actual": 2483,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "electronics.bad_rate",
+      "expected": 0.1300845751107531,
+      "actual": 0.1300845751107531,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashio_female_clothing.orders",
+      "expected": 36.0,
+      "actual": 36,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashio_female_clothing.bad_rate",
+      "expected": 0.16666666666666666,
+      "actual": 0.16666666666666666,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_bags_accessories.orders",
+      "expected": 1804.0,
+      "actual": 1804,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_bags_accessories.bad_rate",
+      "expected": 0.1008869179600887,
+      "actual": 0.1008869179600887,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_childrens_clothes.orders",
+      "expected": 5.0,
+      "actual": 5,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_childrens_clothes.bad_rate",
+      "expected": 0.0,
+      "actual": 0,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_male_clothing.orders",
+      "expected": 105.0,
+      "actual": 105,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_male_clothing.bad_rate",
+      "expected": 0.22857142857142856,
+      "actual": 0.22857142857142856,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_shoes.orders",
+      "expected": 229.0,
+      "actual": 229,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_shoes.bad_rate",
+      "expected": 0.1091703056768559,
+      "actual": 0.1091703056768559,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_sport.orders",
+      "expected": 24.0,
+      "actual": 24,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_sport.bad_rate",
+      "expected": 0.041666666666666664,
+      "actual": 0.041666666666666664,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_underwear_beach.orders",
+      "expected": 116.0,
+      "actual": 116,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fashion_underwear_beach.bad_rate",
+      "expected": 0.16379310344827586,
+      "actual": 0.16379310344827586,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fixed_telephony.orders",
+      "expected": 209.0,
+      "actual": 209,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "fixed_telephony.bad_rate",
+      "expected": 0.1674641148325359,
+      "actual": 0.1674641148325359,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "flowers.orders",
+      "expected": 27.0,
+      "actual": 27,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "flowers.bad_rate",
+      "expected": 0.037037037037037035,
+      "actual": 0.037037037037037035,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "food.orders",
+      "expected": 431.0,
+      "actual": 431,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "food.bad_rate",
+      "expected": 0.09976798143851508,
+      "actual": 0.09976798143851508,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "food_drink.orders",
+      "expected": 218.0,
+      "actual": 218,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "food_drink.bad_rate",
+      "expected": 0.04128440366972477,
+      "actual": 0.04128440366972477,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_bedroom.orders",
+      "expected": 90.0,
+      "actual": 90,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_bedroom.bad_rate",
+      "expected": 0.12222222222222222,
+      "actual": 0.12222222222222222,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_decor.orders",
+      "expected": 6152.0,
+      "actual": 6152,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_decor.bad_rate",
+      "expected": 0.14905721716514955,
+      "actual": 0.14905721716514955,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_living_room.orders",
+      "expected": 402.0,
+      "actual": 402,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_living_room.bad_rate",
+      "expected": 0.13432835820895522,
+      "actual": 0.13432835820895522,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_mattress_and_upholstery.orders",
+      "expected": 37.0,
+      "actual": 37,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "furniture_mattress_and_upholstery.bad_rate",
+      "expected": 0.1891891891891892,
+      "actual": 0.1891891891891892,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "garden_tools.orders",
+      "expected": 3388.0,
+      "actual": 3388,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "garden_tools.bad_rate",
+      "expected": 0.1180637544273908,
+      "actual": 0.1180637544273908,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "health_beauty.orders",
+      "expected": 8569.0,
+      "actual": 8569,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "health_beauty.bad_rate",
+      "expected": 0.11343213910608006,
+      "actual": 0.11343213910608006,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_appliances.orders",
+      "expected": 744.0,
+      "actual": 744,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_appliances.bad_rate",
+      "expected": 0.11021505376344086,
+      "actual": 0.11021505376344086,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_appliances_2.orders",
+      "expected": 226.0,
+      "actual": 226,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_appliances_2.bad_rate",
+      "expected": 0.12389380530973451,
+      "actual": 0.12389380530973451,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_comfort_2.orders",
+      "expected": 21.0,
+      "actual": 21,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_comfort_2.bad_rate",
+      "expected": 0.19047619047619047,
+      "actual": 0.19047619047619047,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_confort.orders",
+      "expected": 350.0,
+      "actual": 350,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_confort.bad_rate",
+      "expected": 0.1742857142857143,
+      "actual": 0.1742857142857143,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_construction.orders",
+      "expected": 467.0,
+      "actual": 467,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "home_construction.bad_rate",
+      "expected": 0.15845824411134904,
+      "actual": 0.15845824411134904,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "housewares.orders",
+      "expected": 5647.0,
+      "actual": 5647,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "housewares.bad_rate",
+      "expected": 0.11563662121480432,
+      "actual": 0.11563662121480432,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "industry_commerce_and_business.orders",
+      "expected": 227.0,
+      "actual": 227,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "industry_commerce_and_business.bad_rate",
+      "expected": 0.09691629955947137,
+      "actual": 0.09691629955947137,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "kitchen_dining_laundry_garden_furniture.orders",
+      "expected": 236.0,
+      "actual": 236,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "kitchen_dining_laundry_garden_furniture.bad_rate",
+      "expected": 0.1059322033898305,
+      "actual": 0.1059322033898305,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "la_cuisine.orders",
+      "expected": 12.0,
+      "actual": 12,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "la_cuisine.bad_rate",
+      "expected": 0.16666666666666666,
+      "actual": 0.16666666666666666,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "luggage_accessories.orders",
+      "expected": 1010.0,
+      "actual": 1010,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "luggage_accessories.bad_rate",
+      "expected": 0.08118811881188119,
+      "actual": 0.08118811881188119,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "market_place.orders",
+      "expected": 265.0,
+      "actual": 265,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "market_place.bad_rate",
+      "expected": 0.10566037735849057,
+      "actual": 0.10566037735849057,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "music.orders",
+      "expected": 37.0,
+      "actual": 37,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "music.bad_rate",
+      "expected": 0.08108108108108109,
+      "actual": 0.08108108108108109,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "musical_instruments.orders",
+      "expected": 602.0,
+      "actual": 602,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "musical_instruments.bad_rate",
+      "expected": 0.11461794019933555,
+      "actual": 0.11461794019933555,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "office_furniture.orders",
+      "expected": 1241.0,
+      "actual": 1241,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "office_furniture.bad_rate",
+      "expected": 0.21837228041901693,
+      "actual": 0.21837228041901693,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "party_supplies.orders",
+      "expected": 37.0,
+      "actual": 37,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "party_supplies.bad_rate",
+      "expected": 0.16216216216216217,
+      "actual": 0.16216216216216217,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "pc_gamer.orders",
+      "expected": 7.0,
+      "actual": 7,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "pc_gamer.bad_rate",
+      "expected": 0.2857142857142857,
+      "actual": 0.2857142857142857,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "perfumery.orders",
+      "expected": 3060.0,
+      "actual": 3060,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "perfumery.bad_rate",
+      "expected": 0.11666666666666667,
+      "actual": 0.11666666666666667,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "pet_shop.orders",
+      "expected": 1672.0,
+      "actual": 1672,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "pet_shop.bad_rate",
+      "expected": 0.10466507177033493,
+      "actual": 0.10466507177033493,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "portateis_cozinha_e_preparadores_de_alimentos.orders",
+      "expected": 13.0,
+      "actual": 13,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "portateis_cozinha_e_preparadores_de_alimentos.bad_rate",
+      "expected": 0.23076923076923078,
+      "actual": 0.23076923076923078,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "security_and_services.orders",
+      "expected": 2.0,
+      "actual": 2,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "security_and_services.bad_rate",
+      "expected": 0.5,
+      "actual": 0.5,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "signaling_and_security.orders",
+      "expected": 136.0,
+      "actual": 136,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "signaling_and_security.bad_rate",
+      "expected": 0.11029411764705882,
+      "actual": 0.11029411764705882,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "small_appliances.orders",
+      "expected": 602.0,
+      "actual": 602,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "small_appliances.bad_rate",
+      "expected": 0.11461794019933555,
+      "actual": 0.11461794019933555,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "small_appliances_home_oven_and_coffee.orders",
+      "expected": 72.0,
+      "actual": 72,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "small_appliances_home_oven_and_coffee.bad_rate",
+      "expected": 0.06944444444444445,
+      "actual": 0.06944444444444445,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "sports_leisure.orders",
+      "expected": 7450.0,
+      "actual": 7450,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "sports_leisure.bad_rate",
+      "expected": 0.11208053691275167,
+      "actual": 0.11208053691275167,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "stationery.orders",
+      "expected": 2229.0,
+      "actual": 2229,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "stationery.bad_rate",
+      "expected": 0.09690444145356662,
+      "actual": 0.09690444145356662,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "tablets_printing_image.orders",
+      "expected": 76.0,
+      "actual": 76,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "tablets_printing_image.bad_rate",
+      "expected": 0.13157894736842105,
+      "actual": 0.13157894736842105,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "telephony.orders",
+      "expected": 4050.0,
+      "actual": 4050,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "telephony.bad_rate",
+      "expected": 0.13925925925925925,
+      "actual": 0.13925925925925925,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "toys.orders",
+      "expected": 3754.0,
+      "actual": 3754,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "toys.bad_rate",
+      "expected": 0.11241342567927544,
+      "actual": 0.11241342567927544,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "unknown.orders",
+      "expected": 1348.0,
+      "actual": 1348,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "unknown.bad_rate",
+      "expected": 0.16691394658753708,
+      "actual": 0.16691394658753708,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "watches_gifts.orders",
+      "expected": 5435.0,
+      "actual": 5435,
+      "status": "match"
+    },
+    {
+      "query": "by_category",
+      "item": "watches_gifts.bad_rate",
+      "expected": 0.1359705611775529,
+      "actual": 0.1359705611775529,
+      "status": "match"
+    },
+    {
+      "query": "by_review_score",
+      "item": "1.orders",
+      "expected": 9354.0,
+      "actual": 9354,
+      "status": "match"
+    },
+    {
+      "query": "by_review_score",
+      "item": "2.orders",
+      "expected": 2919.0,
+      "actual": 2919,
+      "status": "match"
+    },
+    {
+      "query": "by_review_score",
+      "item": "3.orders",
+      "expected": 7916.0,
+      "actual": 7916,
+      "status": "match"
+    },
+    {
+      "query": "by_review_score",
+      "item": "4.orders",
+      "expected": 18894.0,
+      "actual": 18894,
+      "status": "match"
+    },
+    {
+      "query": "by_review_score",
+      "item": "5.orders",
+      "expected": 56749.0,
+      "actual": 56749,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-09-01.orders",
+      "expected": 1.0,
+      "actual": 1,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-09-01.late_rate",
+      "expected": 1.0,
+      "actual": 1,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-10-01.orders",
+      "expected": 262.0,
+      "actual": 262,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-10-01.late_rate",
+      "expected": 0.007633587786259542,
+      "actual": 0.007633587786259542,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-12-01.orders",
+      "expected": 1.0,
+      "actual": 1,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2016-12-01.late_rate",
+      "expected": 0.0,
+      "actual": 0,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-01-01.orders",
+      "expected": 741.0,
+      "actual": 741,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-01-01.late_rate",
+      "expected": 0.029689608636977057,
+      "actual": 0.029689608636977057,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-02-01.orders",
+      "expected": 1643.0,
+      "actual": 1643,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-02-01.late_rate",
+      "expected": 0.02799756542909312,
+      "actual": 0.02799756542909312,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-03-01.orders",
+      "expected": 2527.0,
+      "actual": 2527,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-03-01.late_rate",
+      "expected": 0.05500593589236249,
+      "actual": 0.05500593589236249,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-04-01.orders",
+      "expected": 2290.0,
+      "actual": 2290,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-04-01.late_rate",
+      "expected": 0.07729257641921397,
+      "actual": 0.07729257641921397,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-05-01.orders",
+      "expected": 3518.0,
+      "actual": 3518,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-05-01.late_rate",
+      "expected": 0.03439454235361,
+      "actual": 0.03439454235361,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-06-01.orders",
+      "expected": 3111.0,
+      "actual": 3111,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-06-01.late_rate",
+      "expected": 0.03792992606878817,
+      "actual": 0.03792992606878817,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-07-01.orders",
+      "expected": 3842.0,
+      "actual": 3842,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-07-01.late_rate",
+      "expected": 0.03357626236335242,
+      "actual": 0.03357626236335242,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-08-01.orders",
+      "expected": 4165.0,
+      "actual": 4165,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-08-01.late_rate",
+      "expected": 0.033133253301320525,
+      "actual": 0.033133253301320525,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-09-01.orders",
+      "expected": 4118.0,
+      "actual": 4118,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-09-01.late_rate",
+      "expected": 0.05123846527440505,
+      "actual": 0.05123846527440505,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-10-01.orders",
+      "expected": 4446.0,
+      "actual": 4446,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-10-01.late_rate",
+      "expected": 0.05150697255960414,
+      "actual": 0.05150697255960414,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-11-01.orders",
+      "expected": 7238.0,
+      "actual": 7238,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-11-01.late_rate",
+      "expected": 0.14147554573086488,
+      "actual": 0.14147554573086488,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-12-01.orders",
+      "expected": 5461.0,
+      "actual": 5461,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2017-12-01.late_rate",
+      "expected": 0.08258560703167918,
+      "actual": 0.08258560703167918,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-01-01.orders",
+      "expected": 7013.0,
+      "actual": 7013,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-01-01.late_rate",
+      "expected": 0.06487950948238985,
+      "actual": 0.06487950948238985,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-02-01.orders",
+      "expected": 6507.0,
+      "actual": 6507,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-02-01.late_rate",
+      "expected": 0.15890579376056554,
+      "actual": 0.15890579376056554,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-03-01.orders",
+      "expected": 6948.0,
+      "actual": 6948,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-03-01.late_rate",
+      "expected": 0.21056419113413932,
+      "actual": 0.21056419113413932,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-04-01.orders",
+      "expected": 6752.0,
+      "actual": 6752,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-04-01.late_rate",
+      "expected": 0.0519845971563981,
+      "actual": 0.0519845971563981,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-05-01.orders",
+      "expected": 6722.0,
+      "actual": 6722,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-05-01.late_rate",
+      "expected": 0.08182088664088069,
+      "actual": 0.08182088664088069,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-06-01.orders",
+      "expected": 6075.0,
+      "actual": 6075,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-06-01.late_rate",
+      "expected": 0.013662551440329218,
+      "actual": 0.013662551440329218,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-07-01.orders",
+      "expected": 6121.0,
+      "actual": 6121,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-07-01.late_rate",
+      "expected": 0.04345695147851658,
+      "actual": 0.04345695147851658,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-08-01.orders",
+      "expected": 6330.0,
+      "actual": 6330,
+      "status": "match"
+    },
+    {
+      "query": "by_month",
+      "item": "2018-08-01.late_rate",
+      "expected": 0.10284360189573459,
+      "actual": 0.10284360189573459,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "1.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "1.bad_rate",
+      "expected": 0.375,
+      "actual": 0.375,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "2.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "2.bad_rate",
+      "expected": 0.3828125,
+      "actual": 0.3828125,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "3.orders",
+      "expected": 127.0,
+      "actual": 127,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "3.bad_rate",
+      "expected": 0.33858267716535434,
+      "actual": 0.33858267716535434,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "4.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "4.bad_rate",
+      "expected": 0.46875,
+      "actual": 0.46875,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "5.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "5.bad_rate",
+      "expected": 0.3984375,
+      "actual": 0.3984375,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "6.orders",
+      "expected": 127.0,
+      "actual": 127,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "6.bad_rate",
+      "expected": 0.47244094488188976,
+      "actual": 0.47244094488188976,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "7.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "7.bad_rate",
+      "expected": 0.65625,
+      "actual": 0.65625,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "8.orders",
+      "expected": 127.0,
+      "actual": 127,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "8.bad_rate",
+      "expected": 0.4881889763779528,
+      "actual": 0.4881889763779528,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "9.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "9.bad_rate",
+      "expected": 0.625,
+      "actual": 0.625,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "10.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_decile",
+      "item": "10.bad_rate",
+      "expected": 0.75,
+      "actual": 0.75,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "Standard.orders",
+      "expected": 958.0,
+      "actual": 958,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "Standard.bad_rate",
+      "expected": 0.4467640918580375,
+      "actual": 0.44676409185803756,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "Elevated.orders",
+      "expected": 191.0,
+      "actual": 191,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "Elevated.bad_rate",
+      "expected": 0.5706806282722513,
+      "actual": 0.5706806282722513,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "High.orders",
+      "expected": 128.0,
+      "actual": 128,
+      "status": "match"
+    },
+    {
+      "query": "by_risk_band",
+      "item": "High.bad_rate",
+      "expected": 0.75,
+      "actual": 0.75,
+      "status": "match"
+    },
+    {
+      "query": "filter_state_sp",
+      "item": "orders",
+      "expected": 40273,
+      "actual": 40273,
+      "status": "match"
+    },
+    {
+      "query": "filter_state_sp",
+      "item": "late_rate",
+      "expected": 0.05832691877933106,
+      "actual": 0.05832691877933106,
+      "status": "match"
+    },
+    {
+      "query": "filter_state_sp",
+      "item": "rate_ratio",
+      "expected": 5.189912600074268,
+      "actual": 5.189912600074268,
+      "status": "match"
+    },
+    {
+      "query": "filter_year_2018",
+      "item": "orders",
+      "expected": 52468,
+      "actual": 52468,
+      "status": "match"
+    },
+    {
+      "query": "filter_year_2018",
+      "item": "late_rate",
+      "expected": 0.09249447282152931,
+      "actual": 0.09249447282152931,
+      "status": "match"
+    },
+    {
+      "query": "filter_year_2018",
+      "item": "late_bad_rate",
+      "expected": 0.5376056047805481,
+      "actual": 0.5376056047805481,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "0-7 days early.orders",
+      "expected": 22034.0,
+      "actual": 22034,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "0-7 days early.bad_rate",
+      "expected": 0.1016156848506853,
+      "actual": 0.1016156848506853,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "1-3 days late.orders",
+      "expected": 2636.0,
+      "actual": 2636,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "1-3 days late.bad_rate",
+      "expected": 0.19119878603945373,
+      "actual": 0.19119878603945373,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "15+ days early.orders",
+      "expected": 29453.0,
+      "actual": 29453,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "15+ days early.bad_rate",
+      "expected": 0.09156961939361016,
+      "actual": 0.09156961939361016,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "15+ days late.orders",
+      "expected": 1504.0,
+      "actual": 1504,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "15+ days late.bad_rate",
+      "expected": 0.7878989361702128,
+      "actual": 0.7878989361702128,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "4-7 days late.orders",
+      "expected": 1773.0,
+      "actual": 1773,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "4-7 days late.bad_rate",
+      "expected": 0.6125211505922166,
+      "actual": 0.6125211505922166,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "8-14 days early.orders",
+      "expected": 36676.0,
+      "actual": 36676,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "8-14 days early.bad_rate",
+      "expected": 0.08711418911549787,
+      "actual": 0.08711418911549787,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "8-14 days late.orders",
+      "expected": 1748.0,
+      "actual": 1748,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "8-14 days late.bad_rate",
+      "expected": 0.7814645308924485,
+      "actual": 0.7814645308924485,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "Unknown.orders",
+      "expected": 8.0,
+      "actual": 8,
+      "status": "match"
+    },
+    {
+      "query": "by_delay_bucket",
+      "item": "Unknown.bad_rate",
+      "expected": 0.125,
+      "actual": 0.125,
+      "status": "match"
+    }
+  ]
+}
