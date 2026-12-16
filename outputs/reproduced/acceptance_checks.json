@@ -1,0 +1,6 @@
+{
+  "source_and_controlled_evaluation_checks": "passed",
+  "workbook_value_checks": "passed",
+  "sql_selects_executed": 8,
+  "independent_history_checks": 65
+}

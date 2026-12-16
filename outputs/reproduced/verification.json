@@ -1,0 +1,108 @@
+{
+  "executed_at": "2026-12-16T22:08:55.508076+00:00",
+  "python": "3.12.16",
+  "descriptive": {
+    "orders": 95832,
+    "late_orders": 7661,
+    "late_bad_rate": 0.5405299569246834,
+    "on_time_bad_rate": 0.09222987149969945,
+    "rate_ratio": 5.860682099361321,
+    "relative_increase": 4.860682099361321,
+    "controlled_delay_odds_ratio_per_sd": 1.8644210215338108,
+    "geolocation_rows": 1000163,
+    "distance_coverage": 0.9950329743718174,
+    "mean_distance_km": 600.4221480267857
+  },
+  "historical_reproduction": {
+    "auc": 0.6372518716944844,
+    "train": 5104,
+    "test": 1277,
+    "high_n": 128,
+    "high_bad_rate": 0.75,
+    "test_bad_rate": 0.49569303054032887
+  },
+  "timing_corrected_same_training": {
+    "auc": 0.6380294957463719,
+    "precision": 0.6319018404907976,
+    "recall": 0.4881516587677725,
+    "f1": 0.5508021390374331,
+    "train": 5104,
+    "test": 1277,
+    "train_bad_rate": 0.6561520376175548,
+    "test_bad_rate": 0.49569303054032887,
+    "high_n": 128,
+    "high_bad_rate": 0.75,
+    "high_distance_km": 801.6080546018367,
+    "confusion_matrix": [
+      [
+        464,
+        180
+      ],
+      [
+        324,
+        309
+      ]
+    ]
+  },
+  "availability_safe": {
+    "auc": 0.631168251351643,
+    "precision": 0.6371308016877637,
+    "recall": 0.47709320695102686,
+    "f1": 0.5456187895212286,
+    "train": 4894,
+    "test": 1277,
+    "train_bad_rate": 0.6563138536984062,
+    "test_bad_rate": 0.49569303054032887,
+    "high_n": 128,
+    "high_bad_rate": 0.75,
+    "high_distance_km": 648.3530417227121,
+    "confusion_matrix": [
+      [
+        472,
+        172
+      ],
+      [
+        331,
+        302
+      ]
+    ]
+  },
+  "changed_history_features": 4195,
+  "training_labels_excluded_at_cutoff": 210,
+  "test_start": "2018-05-05 00:00:00",
+  "simulation": {
+    "seed": 42,
+    "rng": "numpy.default_rng (PCG64)",
+    "n_sims": 10000,
+    "control_assumption": 0.75,
+    "treatment_assumption": 0.6375,
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "per_arm": 262,
+    "total": 524,
+    "observed_simulated_power": 0.7774,
+    "test": "scipy chi2_contingency, correction=True (Yates)"
+  },
+  "independent_feature_checks": 65,
+  "sql_query_result_counts": [
+    1,
+    547,
+    1,
+    2,
+    43,
+    27,
+    2,
+    43
+  ],
+  "source_sha256": {
+    "olist_customers_dataset.csv": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+    "olist_geolocation_dataset.csv": "b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6",
+    "olist_orders_dataset.csv": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+    "olist_order_items_dataset.csv": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+    "olist_order_payments_dataset.csv": "4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0",
+    "olist_order_reviews_dataset.csv": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+    "olist_products_dataset.csv": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+    "olist_sellers_dataset.csv": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+    "product_category_name_translation.csv": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278"
+  }
+}

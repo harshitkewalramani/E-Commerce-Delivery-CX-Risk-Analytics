@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local public source data and generated row-level outputs
+data/raw/
+outputs/reproduced/*.sqlite
+outputs/reproduced/held_out_scores.csv
+outputs/reproduced/sample_review_features.csv
